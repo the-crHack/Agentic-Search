@@ -2,8 +2,6 @@
 
 A system that takes any topic query and returns a structured, source-traced table of discovered entities — built for the CIIR Agentic Search Challenge.
 
-**Live demo:** *(deploy to Railway/Render and add URL here)*
-
 ---
 
 ## What it does
