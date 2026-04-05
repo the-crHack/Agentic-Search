@@ -1,0 +1,147 @@
+.table-wrap {
+  display: grid;
+  gap: 12px;
+}
+
+.table-scroll {
+  overflow: auto;
+  border-radius: 20px;
+  border: 1px solid rgba(120, 88, 44, 0.1);
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 16px 40px rgba(93, 71, 50, 0.08);
+}
+
+.rtable {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  table-layout: auto;
+  background: transparent;
+}
+
+.rtable thead tr {
+  background: linear-gradient(180deg, #fcf8f2, #f6efe4);
+}
+
+.rtable th {
+  padding: 16px 18px;
+  text-align: left;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #917f6f;
+  border-bottom: 1px solid rgba(120, 88, 44, 0.12);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.rtable th.sortable {
+  cursor: pointer;
+  transition: color 0.18s ease;
+}
+
+.rtable th.sortable:hover {
+  color: #8f4518;
+}
+
+.sort-icon {
+  margin-left: 6px;
+  font-size: 0.68rem;
+  opacity: 0.45;
+}
+
+.col-num {
+  width: 56px;
+  text-align: center !important;
+  color: #b1a191 !important;
+}
+
+.rtable td {
+  padding: 17px 18px;
+  border-bottom: 1px solid rgba(120, 88, 44, 0.08);
+  vertical-align: top;
+  color: #5d5146;
+  background: rgba(255, 255, 255, 0.32);
+}
+
+.rtable td.col-num {
+  color: #b1a191;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.rtable tr:last-child td {
+  border-bottom: 0;
+}
+
+.rtable tbody tr:hover td {
+  background: rgba(252, 247, 240, 0.88);
+}
+
+.rtable tbody tr.hl td {
+  background: rgba(255, 239, 225, 0.94);
+}
+
+.rtable td:nth-child(2) .cv {
+  color: #201912;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rtable td:nth-child(3),
+.rtable td:nth-child(4) {
+  min-width: 220px;
+}
+
+.rtable td:nth-child(2) {
+  width: 1%;
+  min-width: 180px;
+  max-width: 260px;
+}
+
+.cv {
+  display: block;
+  word-break: break-word;
+}
+
+.ce {
+  color: #b7a99b;
+}
+
+.src-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #8f4518;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+.src-link:hover {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
+
+.src-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: linear-gradient(145deg, #d18451, #a6592a);
+  box-shadow: 0 0 0 5px rgba(209, 132, 81, 0.12);
+}
+
+.table-hint {
+  color: #938678;
+  font-size: 0.82rem;
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .table-scroll {
+    border-radius: 16px;
+  }
+}
